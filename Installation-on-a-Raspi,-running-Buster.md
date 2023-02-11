@@ -9,3 +9,6 @@ while True:
    wait
    read error message
 ```
+So, this page mainly summarizes my take-aways from the `search google` part of the above script
+
+# Installation Process
